@@ -18,7 +18,7 @@ export default async function handler(req, res) {
     const { model, messages } = req.body || {};
 
     const allowedModels = [
-      "llama-3.3-70b-versatile",
+      "openai/gpt-oss-120b",
       "llama-3.1-8b-instant"
     ];
 
