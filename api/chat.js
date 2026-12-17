@@ -19,7 +19,7 @@ export default async function handler(req, res) {
 
     const allowedModels = [
       "openai/gpt-oss-120b",
-      "llama-3.1-8b-instant"
+      "openai/gpt-oss-20b"
     ];
 
     if (!allowedModels.includes(model) ||
